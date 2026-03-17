@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>اتصل بنا - لوفينغ هومز</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body>
+    <header>
+        <h1>لوفينغ هومز (Loving Homes)</h1>
+        <p>نحن هنا للإجابة على جميع استفساراتكم</p>
+                <button id="theme-toggle" style="cursor:pointer; padding: 5px 10px; border-radius: 20px; border: none; background: #fff; color: #1b5e20; font-weight: bold; margin: 10px;">
+    تبديل الوضع 🌙
+</button>
+<div class="zoom-controls">
+    <button id="zoom-out">-</button>
+    <button id="zoom-in">+</button>
+</div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">الرئيسية</a></li>
+            <li><a href="grooming.html">صالة الحلاقة</a></li>
+            <li><a href="rooms.html">غرف الإقامة</a></li>
+            <li><a href="delivery.html">خدمة التوصيل</a></li>
+            <li><a href="pastures.html">المراعي الآمنة</a></li>
+            <li><a href="vet.html">الخدمات البيطرية</a></li>
+            <li><a href="other.html">مرافق أخرى</a></li>
+            <li><a href="packages.html">الباقات</a></li>
+            <li><a href="contact.html">اتصل بنا</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <section>
+            <h2>تواصل معنا للحجز والاستفسار</h2>
+            <img src="images/reception.jpg" alt="فريق الاستقبال" class="main-img-wide">
+            
+            <div class="contact-info">
+                <p>يسعدنا دائماً في لوفينغ هومز تزويد عملائنا المحتملين بكل المعلومات التي يحتاجونها حول الشركة والخدمات والمنتجات التي نقدمها لرعاية الكلاب المتميزة في هونج كونج فنحن هنا لتقديم المساعدة العامة والمشورة بشأن الباقات والخدمات المناسبة لكل كلب حسب شخصيته واحتياجاته الخاصة وتوفير كل سبل الدعم والمساعدة الفنية لضمان تجربة تصفح ممتعة ومفيدة لكل زوارنا الذين يبحثون عن الأفضل لأليفهم المفضل دائماً وأبداً في كل الظروف الجوية المختلفة التي قد تواجهنا خلال فترة إقامتهم الفندقية المتميزة والفريدة من نوعها في المنطقة والتي تضمن لهم وقتاً ممتعاً ومفيداً دائماً وأبداً في كل رحلة معنا بفضل الاهتمام الكبير بأدق التفاصيل والحرص التام على توفير بيئة هادئة ومريحة تساعد الكلاب على الاستمتاع بوقتهم تماماً كما يحبون ويفضلون دائماً في كل زيارة لنا في فندقنا الفاخر والمتميز</p>
+            </div>
+
+            <form id="contactForm">
+                <label for="name">الاسم الكامل:</label>
+                <input type="text" id="name" name="name" required placeholder="أدخل اسمك هنا">
+
+                <label for="email">البريد الإلكتروني:</label>
+                <input type="email" id="email" name="email" required placeholder="example@mail.com">
+
+                <label for="service">الخدمة المطلوبة:</label>
+                <select id="service" name="service">
+                    <option value="general">استفسار عام</option>
+                    <option value="grooming">حلاقة ومنتجع</option>
+                    <option value="boarding">إقامة فندقية</option>
+                    <option value="delivery">خدمة توصيل</option>
+                    <option value="package">حجز باقة معينة</option>
+                    <option value="custom">باقة مخصصة</option>
+                </select>
+
+                <label for="message">رسالتك:</label>
+                <textarea id="message" name="message" rows="6" required placeholder="اكتب استفسارك أو تفاصيل حجزك هنا"></textarea>
+
+                <button type="submit" class="btn">إرسال الرسالة</button>
+            </form>
+            <div id="formStatus" style="margin-top: 20px; text-align: center; font-weight: bold; color: #1b5e20;"></div>
+        </section>
+    </div>
+
+<footer>
+    <div class="footer-content">
+        <p>جميع الحقوق محفوظة &copy; 2026 لوفينغ هومز - هونج كونج</p>
+        
+<div class="social-icons">
+    <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+    <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+</div>
+    </div>
+</footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
